@@ -59,13 +59,14 @@
     justify-content: center;
   }
   aside>div {
-    background-color: rgba(255,255,255,0.8);
+    background-color: rgba(0, 0, 0, 0.75);
     width: 100%;
     max-width: 600px;
+    border: 1px solid var(--darker-gray);
     border-radius: 12px;
     padding: 0 42px;
-    color: var(--black);
-    filter: drop-shadow(0 0 0.75rem rgba(0,0,0,0.3));
+    color: var(--white);
+    filter: drop-shadow(0 0 0.75rem rgba(0, 0, 0, 0.3));
     backdrop-filter: blur(12px);
   }
   aside>div>div {
