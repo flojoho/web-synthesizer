@@ -1,7 +1,9 @@
+import type { Timbre } from './timbre.svelte';
+
 type Settings = {
   volume: number,
   transposeOffset: number,
-  timbre: OscillatorType,
+  timbre: Timbre,
   buttonSize: number,
   spacingSize: number
 }

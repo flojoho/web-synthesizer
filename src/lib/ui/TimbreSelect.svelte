@@ -1,10 +1,11 @@
 <script lang=ts>
-  import Timbre, { setTimbre } from '../timbre.svelte.js';
+  import timbre, { setTimbre } from '../timbre.svelte.js';
+  import type { Timbre } from '../timbre.svelte.js';
 </script>
 
 <select
-  bind:value={Timbre.value}
-  onchange={e => setTimbre(e.currentTarget.value as OscillatorType)}
+  bind:value={timbre.value}
+  onchange={e => setTimbre(e.currentTarget.value as Timbre)}
 >
   <option value="square">square</option>
   <option value="sawtooth">sawtooth</option>
