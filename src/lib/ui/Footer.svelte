@@ -26,8 +26,8 @@
 <style>
   footer {
     width: 100%;
-    background-color: var(--dark-gray);
-    padding: 16px 0;
+    background-color: var(--darker-gray);
+    height: 3.4rem;
     display: flex;
     align-items: center;
     overflow: auto;
@@ -38,11 +38,10 @@
 
   #settings-button {
     border: none;
-    background-color: var(--gray);
     color: var(--white);
     font-size: 0.8rem;
-    width: 48px;
-    height: 48px;
+    width: 2.5rem;
+    height: 2.5rem;
     border-radius: 50%;
     cursor: pointer;
     display: flex;
