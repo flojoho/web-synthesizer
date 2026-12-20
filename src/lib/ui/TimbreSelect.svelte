@@ -3,7 +3,7 @@
 </script>
 
 <select
-  bind:value={Timbre.state}
+  bind:value={Timbre.value}
   onchange={e => setTimbre(e.currentTarget.value as OscillatorType)}
 >
   <option value="square">square</option>

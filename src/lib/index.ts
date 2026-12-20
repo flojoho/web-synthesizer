@@ -4,14 +4,7 @@ import { Note } from './note.js';
 import { nextTimbre } from './timbre.svelte.js';
 import volume, {setVolume} from './volume.svelte.js';
 import { enableHighlight, disableHighlight } from './buttonGridDtos.svelte.js';
-//import './ui/SettingsModal.js';
-//import HeatMap from './ui/HeatMap.js';
-
-/*addEventListener('resize', () => {
-  ButtonGrid.render();
-  HeatMap.clear();
-});*/
-
+import Timbre from './timbre.svelte.js';
 
 type Statistics = {
   volume: number,
@@ -42,7 +35,7 @@ const notes: Notes = {};
 function noteKeyGotPressed(keyCode: string) {
   const noteNumber = noteNumberFromKey(keyCode);
   if(noteNumber === null) return;
-  const note = new Note(noteNumber);
+  const note = new Note(noteNumber, Timbre.value);
   notes[keyCode] = note;
   note.start();
 

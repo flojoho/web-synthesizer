@@ -1,7 +1,7 @@
 import settings from './settings.js';
 
 let timbre = $state({
-  state: settings.get('timbre')
+  value: settings.get('timbre')
 });
 
 const oscillatorTypes: OscillatorType[] = [
@@ -11,12 +11,12 @@ const oscillatorTypes: OscillatorType[] = [
   'sine'
 ];
 
-const initialIndex = oscillatorTypes.indexOf(timbre.state);
+const initialIndex = oscillatorTypes.indexOf(timbre.value);
 
 let currentIndex = initialIndex >= 0 ? initialIndex : 0;
 
 export const setTimbre = (newTimbre: OscillatorType) => {
-  timbre.state = newTimbre;
+  timbre.value = newTimbre;
   settings.set('timbre', newTimbre);
   currentIndex = oscillatorTypes.indexOf(newTimbre);
 }
@@ -27,8 +27,8 @@ export const nextTimbre = () => {
   } else {
     currentIndex++;
   }
-  timbre.state = oscillatorTypes[currentIndex];
-  settings.set('timbre', timbre.state);
+  timbre.value = oscillatorTypes[currentIndex];
+  settings.set('timbre', timbre.value);
 }
 
 export default timbre;

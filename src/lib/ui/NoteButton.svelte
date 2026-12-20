@@ -1,5 +1,6 @@
 <script lang=ts>
   import { Note } from '../note.js';
+  import Timbre from '../timbre.svelte.js';
   interface Props {
     x: number,
     y: number,
@@ -19,7 +20,7 @@
 
     xTouchStart = e.targetTouches[0].clientX;
     
-    note = new Note(noteNumber);
+    note = new Note(noteNumber, Timbre.value);
     note.start();
 
     highlighted = true;

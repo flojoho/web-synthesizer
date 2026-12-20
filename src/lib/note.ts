@@ -15,10 +15,11 @@ export class Note {
   private fadeInDuration = 0.005;
   private fadeOutDuration = 0.08;
   private gainNode!: GainNode;
-  private oscillatorType: OscillatorType = Timbre.state;
+  private oscillatorType: OscillatorType;
   
-  constructor(noteNumber: number) {
+  constructor(noteNumber: number, oscillatorType: OscillatorType) {
     this.noteNumber = noteNumber;
+    this.oscillatorType = oscillatorType;
   }
 
   public start() {
